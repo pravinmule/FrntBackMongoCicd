@@ -48,7 +48,7 @@ resource "aws_instance" "backend" {
     set -e
 
     dnf update -y
-    dnf install -y nodejs git
+    dnf install -y nodejs22 git
 
     npm install -g pm2
 
@@ -85,7 +85,7 @@ resource "aws_instance" "frontend" {
     set -e
 
     dnf update -y
-    dnf install -y nodejs git nginx
+    dnf install -y nodejs22 git nginx
 
     cd /home/ec2-user
     git clone https://github.com/pravinmule/TodoReactNodeExpress.git
